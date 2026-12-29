@@ -1,0 +1,1 @@
+{"name":"arena-tigre","version":"2.0.0","private":true,"scripts":{"start":"node app.js"},"dependencies":{"express":"^4.21.2","dotenv":"^16.4.7","mysql2":"^3.12.0","jsonwebtoken":"^9.0.2","multer":"^2.0.2"}}
